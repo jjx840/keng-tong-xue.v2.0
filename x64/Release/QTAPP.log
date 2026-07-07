@@ -1,0 +1,24 @@
+﻿  main.cpp
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+  All 36 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  QTAPP.vcxproj -> D:\JJX_USB\Code\src\x64\Release\QT.exe
+  D:\JJX_USB\Code\src\x64\Release\QT.exe: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\Qt6Core.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\icuin78.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\icuuc78.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\icudt78.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\z.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\double-conversion.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\pcre2-16.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\zstd.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\Qt6Widgets.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\Qt6Gui.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\libpng16.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\harfbuzz.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\freetype.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\bz2.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\brotlidec.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\brotlicommon.dll: message: 正在部署依赖项
+  D:\JJX_USB\Code\src\x64\Release\md4c.dll: message: 正在部署依赖项
